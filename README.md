@@ -1,17 +1,19 @@
 <!-- THEME_INDEX:0 -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Alix%20Meng&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Builder%20%C2%B7%20AI%20%26%20Automation%20%C2%B7%20Lab%20Informatics&descAlignY=60&descSize=16" alt="Alix Meng Banner" />
+<img width="100%" src="./assets/banner.jpg" alt="Alix Meng Banner" />
+
+<br/><br/>
 
 <a href="https://github.com/AlixMeng">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Building+AI+Agents+%26+Automation+Workflows;Python+%7C+C%23+%7C+Go+%7C+TypeScript+%7C+Docker;Always+exploring+useful+open-source+tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Full-Stack+Builder+%C2%B7+AI+%26+Automation+Workflows;Python+%7C+C%23+%7C+Go+%7C+TypeScript+%7C+Docker;Laboratory+Informatics+%26+Open-Source+Explorer" alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-AlixMeng-181717?style=flat-square&logo=github)](https://github.com/AlixMeng)
-[![Website](https://img.shields.io/badge/Blog-alixmeng.github.io-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://alixmeng.github.io)
-[![Theme](https://img.shields.io/badge/Theme-Tokyo%20Night-7aa2f7?style=flat-square)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-AlixMeng-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7)](https://github.com/AlixMeng)
+[![Website](https://img.shields.io/badge/Blog-alixmeng.github.io-7aa2f7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alixmeng.github.io)
+[![Theme](https://img.shields.io/badge/Theme-Tokyo%20Night-bb9af7?style=for-the-badge)](#)
 
 </div>
 
@@ -29,13 +31,13 @@
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=7aa2f7" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-1a1b27?style=for-the-badge&logo=csharp&logoColor=7aa2f7" alt="C#" />
+  <img src="https://img.shields.io/badge/Go-1a1b27?style=for-the-badge&logo=go&logoColor=7aa2f7" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=7aa2f7" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=7aa2f7" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-1a1b27?style=for-the-badge&logo=cplusplus&logoColor=7aa2f7" alt="C++" />
+  <img src="https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=7aa2f7" alt="Docker" />
 </p>
 
 ---
@@ -67,5 +69,5 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=90&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=85&section=footer" alt="Footer" />
 </div>

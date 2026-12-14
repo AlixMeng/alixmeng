@@ -1,4 +1,4 @@
-<!-- THEME_INDEX:2 -->
+<!-- THEME_INDEX:3 -->
 <div align="center">
 
 <img width="100%" src="./assets/banner.jpg" alt="Alix Meng Banner" />
@@ -6,14 +6,14 @@
 <br/><br/>
 
 <a href="https://github.com/AlixMeng">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=BD93F9&center=true&vCenter=true&width=640&lines=Full-Stack+Builder+%C2%B7+AI+%26+Automation+Workflows;Python+%7C+C%23+%7C+Go+%7C+TypeScript+%7C+Docker;Laboratory+Informatics+%26+Open-Source+Explorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=88C0D0&center=true&vCenter=true&width=640&lines=Full-Stack+Builder+%C2%B7+AI+%26+Automation+Workflows;Python+%7C+C%23+%7C+Go+%7C+TypeScript+%7C+Docker;Laboratory+Informatics+%26+Open-Source+Explorer" alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-AlixMeng-282a36?style=for-the-badge&logo=github&logoColor=bd93f9)](https://github.com/AlixMeng)
-[![Website](https://img.shields.io/badge/Blog-alixmeng.github.io-bd93f9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alixmeng.github.io)
-[![Theme](https://img.shields.io/badge/Theme-Dracula%20Midnight-ff79c6?style=for-the-badge)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-AlixMeng-2e3440?style=for-the-badge&logo=github&logoColor=88c0d0)](https://github.com/AlixMeng)
+[![Website](https://img.shields.io/badge/Blog-alixmeng.github.io-88c0d0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alixmeng.github.io)
+[![Theme](https://img.shields.io/badge/Theme-Nord%20Aurora-81a1c1?style=for-the-badge)](#)
 
 </div>
 
@@ -31,13 +31,13 @@
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-282a36?style=for-the-badge&logo=python&logoColor=bd93f9" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-282a36?style=for-the-badge&logo=csharp&logoColor=bd93f9" alt="C#" />
-  <img src="https://img.shields.io/badge/Go-282a36?style=for-the-badge&logo=go&logoColor=bd93f9" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-282a36?style=for-the-badge&logo=typescript&logoColor=bd93f9" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-282a36?style=for-the-badge&logo=javascript&logoColor=bd93f9" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-282a36?style=for-the-badge&logo=cplusplus&logoColor=bd93f9" alt="C++" />
-  <img src="https://img.shields.io/badge/Docker-282a36?style=for-the-badge&logo=docker&logoColor=bd93f9" alt="Docker" />
+  <img src="https://img.shields.io/badge/Python-2e3440?style=for-the-badge&logo=python&logoColor=88c0d0" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-2e3440?style=for-the-badge&logo=csharp&logoColor=88c0d0" alt="C#" />
+  <img src="https://img.shields.io/badge/Go-2e3440?style=for-the-badge&logo=go&logoColor=88c0d0" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-2e3440?style=for-the-badge&logo=typescript&logoColor=88c0d0" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-2e3440?style=for-the-badge&logo=javascript&logoColor=88c0d0" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-2e3440?style=for-the-badge&logo=cplusplus&logoColor=88c0d0" alt="C++" />
+  <img src="https://img.shields.io/badge/Docker-2e3440?style=for-the-badge&logo=docker&logoColor=88c0d0" alt="Docker" />
 </p>
 
 ---
@@ -56,18 +56,18 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlixMeng&show_icons=true&theme=dracula&hide_border=true" alt="AlixMeng's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlixMeng&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlixMeng&show_icons=true&theme=nord&hide_border=true" alt="AlixMeng's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlixMeng&layout=compact&theme=nord&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=AlixMeng&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=AlixMeng&theme=nord&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlixMeng&theme=dracula&hide_border=true" alt="Activity Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlixMeng&theme=nord&hide_border=true" alt="Activity Graph" />
 </div>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:bd93f9,100:ff79c6&height=85&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2e3440,50:88c0d0,100:81a1c1&height=85&section=footer" alt="Footer" />
 </div>
